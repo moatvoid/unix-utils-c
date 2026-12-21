@@ -1,0 +1,22 @@
+# Compiled binaries (Linux binaries have no file extension)
+say
+echo
+cat
+wc
+hexdump
+head
+cp
+grep
+utils
+
+# Build directory & compiler/platform artifacts
+build/
+*.o
+*.d
+*.out
+*.exe
+*.dSYM/
+
+# Core dumps & OS junk
+core
+.DS_Store
