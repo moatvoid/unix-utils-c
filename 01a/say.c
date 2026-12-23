@@ -4,7 +4,7 @@
 
 int main(int argc, char *argv[]) {
   for (int i = 1; i < argc; i++) {
-    printf("%s", argv[i]);
+    fputs(argv[i], stdout);
     if (i != argc - 1) {
       putchar(' ');
     }
