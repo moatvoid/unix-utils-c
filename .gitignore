@@ -1,7 +1,7 @@
 # Compiled binaries (Linux binaries have no file extension)
 say
 echo
-cat
+dog
 wc
 hexdump
 head
